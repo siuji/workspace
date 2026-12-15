@@ -10,6 +10,16 @@ midias: [d-social, d-ai-automation]
 conecta: [portfolio, superside]
 largura: wide
 ---
+<h3 class="sector">The launch stories</h3>
+
+<div class="row4"><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014615?autopause=0&amp;dnt=1" title="Wikimedia 1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014614?autopause=0&amp;dnt=1" title="Wikimedia 2" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014616?autopause=0&amp;dnt=1" title="Wikimedia 3" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014613?autopause=0&amp;dnt=1" title="Wikimedia 4" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
+
+To launch Baby Globe, we created a series of stories that brought the character to life. We used Weavy to generate the first animation frames and build the character's motion, then separated the scenes into layers for refinement and compositing. The team combined it all with voiceover, music and motion design.
+
+It's one more example of how AI is changing video production as a whole. Animation that once had to be built frame by frame can now start from AI-generated motion, giving the team more time for what really matters: story, craft and finish.
+
+<h3 class="sector">The bigger picture</h3>
+
 <img src="media/work/wikimedia/bg-00.jpg" loading="lazy" alt="Baby Globe, the Wikipedia mascot, with a phone and friends">
 
 For Wikipedia's 25th birthday, the Wikimedia Foundation, the nonprofit behind Wikipedia, wanted a celebration as open and collaborative as Wikipedia itself. The answer was Baby Globe, a mascot that started as a doodle by a volunteer, Wikimedian Jonathan Ferreira.
@@ -33,11 +43,3 @@ The Foundation prefers hand-drawn illustration and animation made by people. As 
 <div class="gallery"><img src="media/work/wikimedia/bg-07.jpg" loading="lazy" alt="Baby Globe versions made by the community" width="1584" height="1126"><img src="media/work/wikimedia/bg-08.jpg" loading="lazy" alt="Community comments about Baby Globe" width="1584" height="1126"></div>
 
 <p class="caption">Community photos: N1ny4 t, CC BY-SA 4.0; Aude, CC BY 4.0; SaraWayra, CC BY-SA 4.0; Patafisik &amp; Elena Tartaglione, CC BY-SA 4.0</p>
-
-<h3 class="sector">My part: the launch stories</h3>
-
-<div class="row4"><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014615?autopause=0&amp;dnt=1" title="Wikimedia 1" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014614?autopause=0&amp;dnt=1" title="Wikimedia 2" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014616?autopause=0&amp;dnt=1" title="Wikimedia 3" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div class="video vertical"><iframe src="https://player.vimeo.com/video/1249014613?autopause=0&amp;dnt=1" title="Wikimedia 4" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
-
-My contribution was the stories for the launch. We used Weavy to generate the first animation frames and build the character's motion, then separated the scenes into layers for refinement and compositing. The team combined it all with voiceover, music and motion design.
-
-It's one more example of how AI is changing video production as a whole. Animation that once had to be built frame by frame can now start from AI-generated motion, giving the team more time for what really matters: story, craft and finish.
