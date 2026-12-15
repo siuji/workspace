@@ -704,3 +704,4 @@ body:not(.classic) .panel.wide .prose ul.logos.mini .logo-c { scale: .68; }
 /* Espaçamento único entre blocos de mídia seguidos (vídeo, galeria, mosaico): o mesmo vão de 8px da grade */
 .prose .video + .gallery, .prose .gallery + .gallery, .prose .gallery + .video, .prose .video + .video { margin-top: 8px; }
 .prose .video:has(+ .gallery), .prose .video:has(+ .video), .prose .gallery:has(+ .gallery), .prose .gallery:has(+ .video) { margin-bottom: 0; }
+.prose p:has(> img:only-child) + .caption, .prose .gallery + .caption { margin-top: 8px; }
